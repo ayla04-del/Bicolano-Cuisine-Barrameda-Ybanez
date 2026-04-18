@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Feedback - Garden of Spice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <div class="logo">
+            <h1>Garden of Spice</h1>
+            <span>Bicolano Cuisine</span>
+        </div>
+        <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="reserve.html">Reserve</a>
+    <a href="contact.html">Contact</a>
+    <a href="feedback.html">Feedback</a>
+    
+</div>
+    </div>
+
+    <section id="feedback" class="feedback-container">
+        <div class="feedback-header">
+            <h2>Customer Feedback</h2>
+        </div>
+
+        <form class="feedback-form">
+            <div class="form-row">
+                <label>Full Name:</label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-row">
+                <label>Email:</label>
+                <input type="email" required>
+            </div>
+
+            <div class="form-row">
+                <label>Phone Number:</label>
+                <input type="text">
+            </div>
+
+            <div class="form-row">
+                <label for="rating">Rating</label>
+                <select id="rating" required>
+                    <option value="">Select Rating</option>
+                    <option>⭐⭐⭐⭐⭐</option>
+                    <option>⭐⭐⭐⭐</option>
+                    <option>⭐⭐⭐</option>
+                    <option>⭐⭐</option>
+                    <option>⭐</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label>Comments/Suggestions:</label>
+                <textarea rows="5"></textarea>
+            </div>
+
+            <div class="feedback-btn-area">
+                <button type="submit">Submit Feedback</button>
+            </div>
+
+            <div id="feedbackPopup" class="popup hidden">
+                <div class="popup-content">
+                    <span class="close-popup" id="closeFeedbackPopup">×</span>
+                    <h3>Feedback Submitted!</h3>
+                    <p>Thank you for your feedback! We appreciate your time and comments.</p>
+                </div>
+            </div>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

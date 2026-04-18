@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Garden of Spice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <div class="logo">
+            <h1>Garden of Spice</h1>
+            <span>Bicolano Cuisine</span>
+        </div>
+        <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="reserve.html">Reserve</a>
+    <a href="contact.html">Contact</a>
+    <a href="feedback.html">Feedback</a>
+    
+</div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="menu-container" id="menu">
+
+    <h1>Our Menu</h1>
+    <hr>
+
+    <div class="tabs">
+        <button class="tab active" onclick="showCategory('main', this)">Main Dishes</button>
+        <button class="tab" onclick="showCategory('rice', this)">Rice Meals</button>
+        <button class="tab" onclick="showCategory('beverage', this)">Beverages</button>
+        <button class="tab" onclick="showCategory('dessert', this)">Desserts</button>
+    </div>
+
+    <hr>
+
+    
+
+    <!-- MAIN DISHES -->
+    <div class="menu-cards category main">
+        <div class="card">
+            <img src="images/bicolexpress.png">
+            <h2>Bicol Express</h2>
+            <p class="desc">Spicy pork cooked in coconut milk and chili.</p>
+            <div class="price-line"><span>₱ 120</span></div>
+            <button class="order-btn green" onclick="addToCart('Bicol Express',120)">🛒 Order</button>
+        </div>
+
+        <div class="card">
+            <img src="images/laing.png">
+            <h2>Laing</h2>
+            <p class="desc">Dried taro leaves simmered in coconut milk.</p>
+            <div class="price-line"><span>₱ 75</span></div>
+            <button class="order-btn red" onclick="addToCart('Laing',75)">🛒 Order</button>
+        </div>
+
+        <div class="card">
+            <img src="images/grilledpork.png">
+            <h2>Grilled Pork</h2>
+            <p class="desc">Tender grilled pork with special sauce.</p>
+            <div class="price-line"><span>₱ 150</span></div>
+            <button class="order-btn green" onclick="addToCart('Grilled Pork',150)">🛒 Order</button>
+        </div>
+    </div>
+
+    <!-- RICE MEALS -->
+    <div class="menu-cards category rice hidden">
+        <div class="card">
+            <img src="images/pork.jpg">
+            <h2>Pork Rice Meal</h2>
+            <p class="desc">Grilled pork served with steamed rice.</p>
+            <span>₱ 170</span>
+            <button class="order-btn green" onclick="addToCart('Grilled Pork',170)">🛒 Order</button>
+        </div>
+
+        <div class="card">
+            <img src="images/chicken.jpg">
+            <h2>Chicken Rice Meal</h2>
+            <p class="desc">Crispy fried chicken with garlic rice.</p>
+            <span>₱ 160</span>
+           <button class="order-btn green" onclick="addToCart('Chicken Rice Meal',160)">🛒 Order</button>
+        </div>
+
+        <div class="card">
+            <img src="images/beef.jpg">
+            <h2>Beef Rice Meal</h2>
+            <p class="desc">Savory beef strips with steamed rice.</p>
+            <span>₱ 180</span>
+            <button class="order-btn green" onclick="addToCart('Beef Rice Meal',180)">🛒 Order</button>
+        </div>
+    </div>
+
+    <!-- BEVERAGES -->
+    <div class="menu-cards category beverage hidden">
+        <div class="card">
+            <img src="images/ice.jpg">
+            <h2>Iced Tea</h2>
+            <p class="desc">Refreshing lemon iced tea.</p>
+            <span>₱ 35</span>
+            <button class="order-btn green" onclick="addToCart('Refreshing Lemond Iced Tea',35)">🛒 Order</button>
+        </div>
+
+        <div class="card">
+            <img src="images/milktea.png">
+            <h2> Iced Coffee</h2>
+            <p class="desc">Iced coffee with milk and whipped cream, surrounded by coffee beans and sugar.</p>
+            <span>₱ 70</span>
+            <button class="order-btn green" onclick="addToCart('Iced Coffee',70)">🛒 Order</button>
+        </div>
+
+        <div class="card">
+            <img src="images/coffee.png">
+            <h2>Milk Tea</h2>
+            <p class="desc">Classic milk tea with tapioca pearls.</p>
+            <span>₱ 75</span>
+            <button class="order-btn green" onclick="addToCart('Milk Tea',75)">🛒 Order</button>
+        </div>
+    </div>
+
+    <!-- DESSERTS -->
+    <div class="menu-cards category dessert hidden">
+        <div class="card">
+            <img src="images/leche.jpg">
+            <h2>Leche Flan</h2>
+            <p class="desc">Creamy caramel custard dessert.</p>
+            <span>₱ 90</span>
+            <button class="order-btn green" onclick="addToCart( 'Leche Flan',90)">🛒 Order</button>
+        </div>
+
+        <div class="card">
+            <img src="images/spicy.png">
+            <h2>Spicy Ice Cream</h2>
+            <p class="desc">Creamy ice cream topped with chili sauce and flakes, blending sweet and spicy flavors in one bold dessert.</p>
+            <span>₱ 85</span>
+           <button class="order-btn green" onclick="addToCart('Spicy Ice Cream',85)">🛒 Order</button>
+        </div>
+
+        <div class="card">
+            <img src="images/tart.jpg">
+            <h2>Tart</h2>
+            <p class="desc">Crisp pastry crust filled with creamy custard and topped with fresh fruits.</p>
+            <span>₱ 45</span>
+            <button class="order-btn green" onclick="addToCart('Tart',45)">🛒 Order</button>
+        </div>
+    </div>
+
+    <!-- CART / CHECKOUT CONTROLS -->
+<div style="text-align:center; margin:20px;">
+    <button onclick="checkout()" class="order-btn green">
+        💳 Checkout
+    </button>
+
+    <button onclick="printReceipt()" class="order-btn red">
+        🧾 Print Receipt
+    </button>
+</div>
+
+<!-- RECEIPT MODAL -->
+<div id="receiptModal" class="modal hidden">
+    <div class="modal-content" id="receiptContent">
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+    
